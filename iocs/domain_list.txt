@@ -1,4 +1,5 @@
 # Auto-generated oleh IOC Manager. Jangan edit manual kecuali darurat.
-# Total: 2
+# Total: 3
 evil.domain.com
+nginxmysql.com
 staupsoaksy.net
