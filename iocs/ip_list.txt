@@ -1,5 +1,5 @@
 # Auto-generated oleh IOC Manager. Jangan edit manual kecuali darurat.
-# Total: 708
+# Total: 709
 101.0.4.62
 101.128.110.145
 101.255.167.234
@@ -708,3 +708,4 @@
 94.154.46.249
 94.154.46.250
 94.26.106.162
+95.111.240.11
